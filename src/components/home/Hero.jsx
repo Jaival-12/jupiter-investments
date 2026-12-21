@@ -11,17 +11,17 @@ import { heroTrustData } from "../../data/heroTrustData";
 
 function Hero() {
   const whatsappMessage = encodeURIComponent(
-`Hello Mr. Vipul,
+  `Hello Mr. Vipul,
 
-I came across the Jupiter Investments website and would like to know more about your financial planning and investment services.
+  I came across the Jupiter Investments website and would like to know more about your mutual fund and SIP services.
 
-Please let me know a convenient time to connect.
+  Please let me know a convenient time to connect.
 
-Thank you.`
+  Thank you.`
   );
 
   const whatsappURL =
-`https://wa.me/919328602322?text=${whatsappMessage}`;
+  `https://wa.me/919328602322?text=${whatsappMessage}`;
 
   const avatars = ["VT", "JI", "RT", "SP"];
 
@@ -87,7 +87,10 @@ Thank you.`
 
               AMFI Registered Mutual Fund Distributor(ARN-351244). 
               <br />
-              Helping individuals and families create, grow and preserve wealth through smart financial planning, investment research and personalized wealth management.
+                Based in Vesu, Surat, Jupiter Investments helps
+                individuals and families understand mutual funds
+                and SIPs, with support for their mutual fund
+                investments.
 
             </p>
 
@@ -101,7 +104,7 @@ Thank you.`
 
               <p className="mt-3 text-base leading-7 text-[#45586c] sm:text-lg sm:leading-8">
 
-                Trusted by hundreds of families for disciplined investing, transparent advice and long-term wealth creation.
+                Personalised service, transparent communication and ongoing mutual fund investment support for individuals and families.
 
               </p>
 
